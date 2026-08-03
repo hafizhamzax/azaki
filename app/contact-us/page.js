@@ -38,7 +38,13 @@ export default function ContactUs() {
         body: JSON.stringify(formData),
       });
 
-      const data = await response.json();
+      const contentType = response.headers.get('content-type') || '';
+      let data = {};
+      if (contentType.includes('application/json')) {
+        data = await response.json();
+      } else {
+        data = { success: false, error: 'Failed to send message. Please try again or email us directly at info@hxtrading.pk' };
+      }
 
       if (response.ok && data.success) {
         setSent(true);
