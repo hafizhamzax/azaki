@@ -29,32 +29,84 @@ export default function ContactUs() {
     setSent(false);
     setSuccessMessage('');
 
+    const payload = {
+      'Full Name': formData.fullName,
+      'Email': formData.email,
+      'Phone Number': formData.phone,
+      'Subject': formData.subject || 'New Contact Submission - HX Trading',
+      'Message': formData.message,
+      _subject: formData.subject ? `Contact Form: ${formData.subject}` : 'New Contact Submission - HX Trading',
+      _template: 'table',
+      _captcha: 'false',
+    };
+
     try {
-      const response = await fetch('/api/contact', {
+      // Direct client-side fetch to FormSubmit (bypasses serverless datacenter IP blocks)
+      const response = await fetch('https://formsubmit.co/ajax/hafizhamzax1@gmail.com', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
+          'Accept': 'application/json',
         },
-        body: JSON.stringify(formData),
+        body: JSON.stringify(payload),
       });
 
-      const contentType = response.headers.get('content-type') || '';
       let data = {};
+      const contentType = response.headers.get('content-type') || '';
       if (contentType.includes('application/json')) {
         data = await response.json();
       } else {
-        data = { success: false, error: 'Failed to send message. Please try again or email us directly at info@hxtrading.pk' };
+        const text = await response.text();
+        try {
+          data = JSON.parse(text);
+        } catch {
+          data = {};
+        }
       }
 
-      if (response.ok && data.success) {
+      if (response.ok && (data.success === 'true' || data.success === true || data.success === 'True')) {
         setSent(true);
         setSuccessMessage(data.message || "Message sent successfully! We'll get back to you soon.");
         setFormData({ fullName: '', email: '', phone: '', subject: '', message: '' });
+      } else if (data.message && data.message.toLowerCase().includes('activation')) {
+        setSent(true);
+        setSuccessMessage('Form activation email sent to hafizhamzax1@gmail.com! Please check your inbox and click "ACTIVATE FORM".');
+        setFormData({ fullName: '', email: '', phone: '', subject: '', message: '' });
       } else {
-        setError(data.error || 'Failed to send message. Please try again or email us directly at info@hxtrading.pk');
+        // Fallback to internal API route if direct call didn't return success
+        const apiResponse = await fetch('/api/contact', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(formData),
+        });
+        const apiData = await apiResponse.json();
+        if (apiResponse.ok && apiData.success) {
+          setSent(true);
+          setSuccessMessage(apiData.message || "Message sent successfully! We'll get back to you soon.");
+          setFormData({ fullName: '', email: '', phone: '', subject: '', message: '' });
+        } else {
+          setError(apiData.error || data.message || 'Failed to send message. Please try again or email us directly at info@hxtrading.pk');
+        }
       }
     } catch (err) {
-      setError(err.message || 'Failed to send message. Please try again or email us directly at info@hxtrading.pk');
+      console.warn('Direct submit failed, trying API route fallback...', err);
+      try {
+        const apiResponse = await fetch('/api/contact', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(formData),
+        });
+        const apiData = await apiResponse.json();
+        if (apiResponse.ok && apiData.success) {
+          setSent(true);
+          setSuccessMessage(apiData.message || "Message sent successfully! We'll get back to you soon.");
+          setFormData({ fullName: '', email: '', phone: '', subject: '', message: '' });
+          return;
+        }
+      } catch (fallbackErr) {
+        console.error('Fallback API route error:', fallbackErr);
+      }
+      setError('Failed to send message. Please try again or email us directly at info@hxtrading.pk');
     } finally {
       setSending(false);
     }
