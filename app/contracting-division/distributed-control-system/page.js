@@ -10,7 +10,7 @@ export default function DistributedControlSystem() {
       <Navbar />
       <main className="flex-1">
         {/* Hero */}
-        <section className="bg-gradient-to-br from-blue-900 via-blue-800 to-blue-700 text-white py-20">
+        <section className="bg-gradient-to-br from-gray-900 via-red-900 to-gray-900 text-white py-20">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <ScrollAnimation>
               <h1 className="text-4xl md:text-6xl font-bold">Distributed Control System</h1>
@@ -38,10 +38,10 @@ export default function DistributedControlSystem() {
 
             {/* CTA */}
             <ScrollAnimation delay={400}>
-              <div className="mt-16 bg-gradient-to-r from-blue-50 to-indigo-50 p-10 rounded-2xl border border-blue-100 text-center">
+              <div className="mt-16 bg-gradient-to-r from-red-50 to-orange-50 p-10 rounded-2xl border border-red-100 text-center">
                 <h3 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">Ready to Get Started?</h3>
                 <p className="text-gray-700 mb-8 max-w-2xl mx-auto text-lg">Contact us today for a customized quote and let us help you with your DCS needs.</p>
-                <Link href="/contracting-division/online-purchase" className="inline-block bg-blue-700 text-white px-10 py-4 rounded-xl hover:bg-blue-800 transition-all duration-300 hover:shadow-lg text-lg font-semibold">
+                <Link href="/contact-us" className="inline-block bg-red-700 text-white px-10 py-4 rounded-xl hover:bg-red-800 transition-all duration-300 hover:shadow-lg text-lg font-semibold">
                   Request a Quote
                 </Link>
               </div>

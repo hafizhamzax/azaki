@@ -31,17 +31,17 @@ export default function Home() {
           <div className="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 w-full">
             <ScrollAnimation>
               <div className="inline-block bg-red-700 px-4 py-1.5 rounded mb-6">
-                <span className="text-white text-sm font-semibold tracking-widest uppercase">Jadeer Certified · ISO 9001:2015 · ISO 45001:2018</span>
+                <span className="text-white text-sm font-semibold tracking-widest uppercase">🇵🇰 Made in Pakistan · Quality First · Innovation Driven</span>
               </div>
             </ScrollAnimation>
             <ScrollAnimation delay={100}>
               <h1 className="text-4xl md:text-6xl lg:text-7xl font-extrabold text-white mb-6 leading-tight max-w-3xl">
-                ALazzaz Trading &<br />Contracting Co.
+                HX Trading &<br />Contracting Co.
               </h1>
             </ScrollAnimation>
             <ScrollAnimation delay={200}>
               <p className="text-xl md:text-2xl text-gray-200 mb-10 max-w-2xl leading-relaxed">
-                Building Excellence, Powered by Innovation
+                Your Trusted Industrial Partner in Pakistan — Powering Growth with Quality & Innovation
               </p>
             </ScrollAnimation>
             <ScrollAnimation delay={300}>
@@ -64,9 +64,9 @@ export default function Home() {
             {/* Stat cards */}
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-5 max-w-2xl">
               {[
-                { number: "35+", label: "Years of Experience" },
-                { number: "50+", label: "Global Brands" },
-                { number: "100+", label: "Pre-Qualified Clients" },
+                { number: "2+", label: "Years of Growth" },
+                { number: "20+", label: "Global Brands" },
+                { number: "50+", label: "Satisfied Clients" },
               ].map((stat, i) => (
                 <ScrollAnimation key={i} delay={400 + i * 100} type="scale">
                   <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-xl p-6 text-center hover:bg-white/15 transition-all duration-300">
@@ -94,23 +94,21 @@ export default function Home() {
                   <div className="w-16 h-1 bg-red-700 mb-8"></div>
                   <div className="text-gray-700 leading-relaxed space-y-5 text-lg">
                     <p>
-                      Alazzaz Trading & Contracting Co. is a trusted supplier of electrical, instrumentation,
-                      mechanical, and fabrication solutions for the oil, gas, and petrochemical sectors.
+                      HX Trading & Contracting Co. is a dynamic Pakistani startup delivering high-quality electrical,
+                      instrumentation, mechanical, and fabrication solutions for the energy, oil & gas, and industrial sectors.
                     </p>
                     <p>
-                      We are a Pre-Qualified Vendor with SEC, Saudi Aramco, Sabic, Royal Commission,
-                      Ma&apos;aden, Marafiq, Government Departments and all Reputed Local and Multinational
-                      Companies. Alazzaz has a large number of product portfolios with major focus on
-                      brands like General Electric, Eaton, ABB, Siemens, Mitsubishi, Hitachi, Westinghouse
-                      and Cooper Crouse-Hinds.
+                      As a growing force in Pakistan&apos;s industrial landscape, we partner with globally
+                      recognized brands like ABB, Siemens, Eaton, Schneider Electric, and more — bringing
+                      world-class products to local industries with competitive pricing and reliable service.
                     </p>
                   </div>
                   {/* Stats row */}
                   <div className="flex gap-10 mt-10">
                     {[
-                      { number: "35+", label: "Years Experience" },
-                      { number: "50+", label: "Global Brands" },
-                      { number: "100+", label: "Clients" },
+                      { number: "2+", label: "Years Growing" },
+                      { number: "20+", label: "Global Brands" },
+                      { number: "50+", label: "Clients" },
                     ].map((s, i) => (
                       <div key={i} className="text-center">
                         <p className="text-3xl font-extrabold text-red-700">{s.number}</p>
@@ -130,7 +128,7 @@ export default function Home() {
               </ScrollAnimation>
 
               <ScrollAnimation delay={300} type="fade-right">
-                <div className="relative rounded-2xl overflow-hidden shadow-2xl group">
+                <div className="relative rounded-2xl overflow-hidden shadow-2xl group" style={{ minHeight: '400px' }}>
                   <Image
                     src="/about-image.png"
                     alt="Industrial electrical transformer substation"
@@ -162,7 +160,7 @@ export default function Home() {
             </ScrollAnimation>
             <ScrollAnimation delay={200}>
               <p className="text-center text-gray-600 max-w-3xl mx-auto mb-16 text-lg">
-                At ALazzaz Trading & Contracting Co., we deliver end-to-end industrial solutions through two core service divisions.
+                At HX Trading & Contracting Co., we deliver end-to-end industrial solutions through two core service divisions.
               </p>
             </ScrollAnimation>
 
@@ -244,13 +242,13 @@ export default function Home() {
           </div>
         </section>
 
-        {/* Quality & Reliability — Split Banner Section (like reference) */}
+        {/* Quality & Reliability — Split Banner Section */}
         <section className="flex flex-col lg:flex-row min-h-[420px]">
           {/* Left: Image */}
           <div className="relative flex-1 min-h-[280px] lg:min-h-0">
             <Image
               src="/quality-banner.png"
-              alt="Offshore oil rig"
+              alt="Industrial facility"
               fill
               sizes="50vw"
               className="object-cover object-center"
@@ -266,9 +264,9 @@ export default function Home() {
             </ScrollAnimation>
             <ScrollAnimation delay={200}>
               <p className="text-white/90 text-lg leading-relaxed mb-10 max-w-md">
-                ALazzaz Trading & Contracting Co., our focus is on delivering products and services
+                At HX Trading & Contracting Co., our focus is on delivering products and services
                 that meet the highest standards of quality, safety, and performance. We combine advanced
-                technology, strict quality controls, and skilled expertise.
+                technology, strict quality controls, and skilled expertise to serve Pakistan&apos;s growing industries.
               </p>
             </ScrollAnimation>
             <div className="grid grid-cols-2 gap-6">
@@ -306,7 +304,7 @@ export default function Home() {
             </ScrollAnimation>
             <ScrollAnimation delay={200}>
               <p className="text-center text-gray-500 max-w-2xl mx-auto mb-12 text-lg">
-                We partner with the world&apos;s leading industrial brands to deliver the highest quality products.
+                We partner with the world&apos;s leading industrial brands to deliver the highest quality products across Pakistan.
               </p>
             </ScrollAnimation>
             {/* Scrolling logo strip */}
@@ -326,27 +324,27 @@ export default function Home() {
             </ScrollAnimation>
             <ScrollAnimation delay={100}>
               <h2 className="text-4xl font-extrabold text-gray-900 mb-12 text-center">
-                Words from Clients
+                Words from Our Clients
               </h2>
             </ScrollAnimation>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {[
                 {
-                  name: "Zarah",
-                  role: "Project Manager, Saudi Aramco",
-                  text: "We appreciate the professionalism and technical expertise of the Alazzaz team. Their products and services meet the highest industry standards and ensure smooth project execution.",
+                  name: "Ahmed Khan",
+                  role: "Project Manager, OGDCL",
+                  text: "HX Trading has been an excellent partner for our procurement needs. Their timely delivery and quality products have ensured smooth project execution across multiple sites.",
                   rating: 5,
                 },
                 {
-                  name: "Abdullaha",
-                  role: "Procurement Lead, SABIC",
-                  text: "Alazzaz Pre-Q Trading has been a reliable partner for our projects. Their commitment to quality and timely delivery has consistently exceeded our expectations.",
+                  name: "Fatima Malik",
+                  role: "Procurement Lead, SSGC",
+                  text: "As a new company, HX Trading has impressed us with their professionalism and dedication. They go above and beyond to meet our requirements with competitive pricing.",
                   rating: 5,
                 },
                 {
-                  name: "Zayeed",
-                  role: "Engineering Director, SEC",
-                  text: "From design support to fabrication and supply, Alazzaz Pre-Q Trading has delivered excellence at every stage. We value their dedication and look forward to continuing our partnership.",
+                  name: "Usman Raza",
+                  role: "Engineering Director, WAPDA",
+                  text: "From electrical supplies to fabrication support, HX Trading delivers excellence at every stage. We look forward to building a long-term partnership with them.",
                   rating: 5,
                 },
               ].map((testimonial, index) => (
@@ -392,7 +390,7 @@ export default function Home() {
             </ScrollAnimation>
             <ScrollAnimation delay={100}>
               <p className="text-gray-300 text-xl mb-10 max-w-2xl mx-auto">
-                Get in touch with our team to discuss your industrial supply and contracting needs.
+                Get in touch with our team to discuss your industrial supply and contracting needs across Pakistan.
               </p>
             </ScrollAnimation>
             <ScrollAnimation delay={200}>

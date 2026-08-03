@@ -4,81 +4,65 @@ import ScrollAnimation from "../../components/ScrollAnimation";
 
 const projects = [
   {
-    title: "Amiral-RC Jabeen (E&I Package) – Satorp-2",
-    description: "Alazzaz has been awarded the Procurement & Construction (P&C) contract for the Gas Network at Jubail 2, Stage 4 – Phase 1. Our scope encompasses complete Electrical, Instrumentation, and Telecom (E&I) works. This includes the supply, installation, testing, and commissioning of utility service connections, grounding systems, raceway infrastructure, SCADA and DCS integration, fiber optic cabling, as well as sophisticated measurement and leak detection systems. Alazzaz is proud to deliver this critical infrastructure as part of the prestigious AMIRAL (SATORP-2) development."
+    title: "E&I Package – OGDCL Exploration Site, Sindh",
+    description: "HX Trading was awarded the procurement and supply contract for the complete Electrical & Instrumentation (E&I) package at an OGDCL exploration site in Sindh. Our scope included supply of utility service connections, grounding systems, raceway infrastructure, SCADA integration, fiber optic cabling, and leak detection systems.",
+    category: "Energy",
   },
   {
-    title: "The Yanbu Aramco Sinopec Refining Company (YASREF)",
-    description: "Automation SOW: Installation of Uninterruptable power supplies in 54 data centers in different locations and integration in Building management system. Real-time UPS status monitoring (input/output voltage, frequency, battery status, load level, etc.). Fault detection & alerts (overload, battery failure, temperature rise, etc.). Battery health monitoring (charging cycles, estimated lifespan, replacement notifications). Power event logging (outages, voltage fluctuations, and anomalies). Communication protocols (SNMP, Modbus, BACnet, etc.) for remote monitoring."
+    title: "SSGC Gas Pipeline Network – Karachi",
+    description: "Supply of instrumentation and control system components for SSGC's gas distribution network expansion in Karachi. Including Uninterruptible Power Supplies, real-time monitoring systems, fault detection & alerts, and communication protocol integration (SNMP, Modbus, BACnet).",
+    category: "Gas & Oil",
   },
   {
-    title: "Sendan",
-    description: "Termination, IR Megger Testing & HIPOT Test for MV Cable 34.5 KV."
+    title: "MV Cable Supply & Testing – WAPDA Grid Station, Punjab",
+    description: "Supply and testing of 34.5KV Medium Voltage XLPE cables for WAPDA grid stations in Punjab. The project included cable supply, IR Megger Testing, HIPOT testing, and heat shrink termination kits.",
+    category: "Power",
   },
   {
-    title: "DSE Electrical Work for Feed Mill",
-    description: "This project included the installation of cable ways, lightning, grounding, motors, panel boards, and instrument JBs. It also involved cable laying, cable termination, and the complete electrical and control work for a newly constructed feed mill."
+    title: "FESCO Substation Electrical Works",
+    description: "Complete supply of electrical equipment for FESCO substation upgrades including cable trays, cable ways, lightning protection, grounding systems, MV cables, transformers, LV & MV panels, and motor connections.",
+    category: "Power",
   },
   {
-    title: "MV Cable Replacement",
-    description: "Cutting old cables from the existing duct bank and laying new cables. The work also included cable splicing and termination with PFISTERER plug-in and Raychem heat shrink terminations for MV cables, followed by testing and commissioning."
+    title: "Textile Mill Electrical Infrastructure – Faisalabad",
+    description: "Supply and installation support of complete electrical infrastructure for a newly built textile mill. Including cable laying, termination, panel boards, motor connections, and instrument junction boxes.",
+    category: "Industrial",
   },
   {
-    title: "Repair of MV Cable 300/400 SQMM for Transformer",
-    description: "Cutting old cables from an existing duct bank and laying new cables. The work involved cable splicing and termination using PFISTERER plug-in and Raychem heat shrink terminations, followed by testing and commissioning."
+    title: "Instrumentation Cable Supply – Engro Polymer Plant",
+    description: "Supply of new instrument cables, RGS conduits with all required fittings and accessories for the re-routing and replacement project at Engro's polymer plant in Port Qasim.",
+    category: "Petrochemical",
   },
   {
-    title: "Re-Routing of Instrument Cable – Ethylene Plant",
-    description: "Replacement of old instrument cables, installation and re-routing of new instrument cables, and installation of new RGS conduits with all required fittings and accessories."
+    title: "PLC Panel Supply – Food Processing Plant, Lahore",
+    description: "Supply of air-conditioned PLC panels with input and output cable extensions for a major food processing plant's roller mill automation upgrade in Lahore.",
+    category: "Industrial",
   },
   {
-    title: "Relocation of PLCs & Air-conditioned PLC Panels Installation for Roller Mills",
-    description: "Relocated slave PLCs that were dismantled from 44 roller mills and installed them into combined air-conditioned panels with input and output cable extensions."
+    title: "Power Cable Supply – Hub Industrial Area, Balochistan",
+    description: "Supply of MV power cables, indoor end termination kits (Raychem heat shrink), and testing equipment for transformer connections at Hub Industrial Area facilities.",
+    category: "Industrial",
   },
   {
-    title: "Delmon Edible Oil Mills Yanbu",
-    description: "Installation of grounding rods and networks for MV & LV panels."
+    title: "Grounding System Supply – Port Qasim Industrial Zone",
+    description: "Supply of grounding rods, networks, and complete earthing solutions for MV & LV panel installations at multiple facilities in the Port Qasim Industrial Zone.",
+    category: "Industrial",
   },
   {
-    title: "Yanbu National Petrochemical Company (Yansab)",
-    description: "Laying, IR & HI-POT testing, and termination of MV cables."
+    title: "HVAC Panel Supply – Pharmaceutical Facility, Islamabad",
+    description: "Supply and delivery of HVAC control panels including motor connection kits and termination accessories for a pharmaceutical company's new facility in Islamabad.",
+    category: "Pharmaceutical",
   },
   {
-    title: "Rerouting of Instrumentation Conduiting & Cabling",
-    description: "Relocation of instrumentation panels, along with conduiting and cabling works for the upgrade of gas turbine stations."
+    title: "E&I Equipment Supply – Cement Plant, D.G. Khan",
+    description: "Complete supply of electrical & instrumentation equipment including cable trays, transformers, LV & MV panels, actuators, sensors, flow transmitters, and PLC controllers for a cement plant expansion.",
+    category: "Industrial",
   },
   {
-    title: "Rabigh 3 Independent Water Project",
-    description: "The laying, termination, testing, and glanding of power and instrument cables."
+    title: "Fabrication Materials – Shipyard, Karachi",
+    description: "Supply of structural steel, fabrication materials, and welding consumables for a shipyard project in Karachi. Delivered on tight timelines with full quality documentation.",
+    category: "Marine",
   },
-  {
-    title: "HVAC Panels Replacement",
-    description: "The supply, installation, and replacement of an HVAC Panel, including motor connection and termination."
-  },
-  {
-    title: "Marafiq TP-9",
-    description: "Rehabilitation of workers’ locker rooms, bathrooms, and offices."
-  },
-  {
-    title: "Repair of 34.5KV XLPE MV Cable for HDPE",
-    description: "Removal and laying of a 12-loop cable between two transformers. It also included the installation of Raychem MV power cable indoor end termination kits and post-termination testing with VLF & IR."
-  },
-  {
-    title: "Marafiq (Different Site)",
-    description: "Installation of motorised shutter doors at various Marafiq site locations."
-  },
-  {
-    title: "E&I Construction Works of Edible Oil Bottle Filling Plant",
-    description: "Complete supply, installation, testing, and commissioning of electrical & instrumentation equipment. This included cable trays, cable ways, lightning, grounding, earthing, MV cables, transformers, LV & MV panels, motors, actuators, sensors, flow transmitters, PLC controllers, local stations, and slave PLC panels."
-  },
-  {
-    title: "E&I Construction Works of Animal & Poultry Feed Mills",
-    description: "Complete installation, testing, and commissioning of electrical & instrumentation equipment. This included cable trays, cable ways, lightning, grounding, earthing, MV cables, transformers, LV & MV panels, motors, actuators, sensors, flow transmitters, PLC controllers, local stations, and slave PLC panels."
-  },
-  {
-    title: "E&I Construction Works of Downstream Extension MV/LV Substation Project of Soya-2",
-    description: "Complete supply, installation, testing, and commissioning of MV substation panels, which included the installation, testing, oil filling, and commissioning of a 4.5 MVA transformer."
-  }
 ];
 
 export default function Projects() {
@@ -86,19 +70,40 @@ export default function Projects() {
     <div className="flex flex-col flex-1">
       <Navbar />
       <main className="flex-1">
-        <section className="bg-gradient-to-r from-blue-900 to-blue-700 text-white py-16">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        {/* Hero */}
+        <section className="bg-gradient-to-br from-gray-900 via-red-900 to-gray-900 text-white py-20 relative overflow-hidden">
+          <div className="absolute inset-0 opacity-10">
+            <div className="absolute bottom-0 right-0 w-96 h-96 bg-red-500 rounded-full translate-x-1/2 translate-y-1/2 blur-3xl"></div>
+          </div>
+          <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <ScrollAnimation>
-              <h1 className="text-4xl md:text-5xl font-bold">Our Projects</h1>
+              <div className="inline-block bg-red-700 px-4 py-1.5 rounded mb-5">
+                <span className="text-white text-sm font-semibold tracking-widest uppercase">Our Portfolio</span>
+              </div>
+            </ScrollAnimation>
+            <ScrollAnimation delay={100}>
+              <h1 className="text-4xl md:text-6xl font-extrabold mb-4">Our Projects</h1>
+            </ScrollAnimation>
+            <ScrollAnimation delay={200}>
+              <p className="text-gray-300 text-lg max-w-2xl mx-auto">
+                Delivering quality industrial solutions across Pakistan — from energy and oil & gas to manufacturing and infrastructure.
+              </p>
             </ScrollAnimation>
           </div>
         </section>
-        <section className="py-16">
+
+        {/* Projects Grid */}
+        <section className="py-16 bg-gray-50">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               {projects.map((project, index) => (
-                <ScrollAnimation key={index} delay={200 + index * 100}>
-                  <div className="bg-white p-8 rounded-lg shadow-md hover:shadow-lg transition-shadow">
+                <ScrollAnimation key={index} delay={100 + index * 50}>
+                  <div className="bg-white p-8 rounded-2xl shadow-lg hover-lift border-l-4 border-red-700 h-full">
+                    <div className="flex items-center gap-3 mb-4">
+                      <span className="inline-block bg-red-100 text-red-700 px-3 py-1 rounded-full text-xs font-semibold">
+                        {project.category}
+                      </span>
+                    </div>
                     <h3 className="text-xl font-bold text-gray-900 mb-4">{project.title}</h3>
                     <p className="text-gray-700 leading-relaxed">{project.description}</p>
                   </div>

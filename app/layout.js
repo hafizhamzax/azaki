@@ -12,8 +12,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Alazzaz Trading & Contracting Co.",
-  description: "Trusted supplier of electrical, instrumentation, mechanical, and fabrication solutions for the oil, gas, and petrochemical sectors.",
+  title: "HX Trading & Contracting Co. – Your Trusted Industrial Partner in Pakistan",
+  description: "HX Trading & Contracting Co. is a Pakistani startup delivering electrical, instrumentation, mechanical, and fabrication solutions for industrial sectors across Pakistan.",
 };
 
 export default function RootLayout({ children }) {

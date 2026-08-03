@@ -29,7 +29,7 @@ export default function Navbar() {
           <div className="relative w-10 h-10 flex-shrink-0">
             <Image
               src="/logo.png"
-              alt="ALazzaz Trading & Contracting Co. Logo"
+              alt="HX Trading & Contracting Co. Logo"
               fill
               sizes="40px"
               className="object-contain"
@@ -37,7 +37,7 @@ export default function Navbar() {
             />
           </div>
           <div className="hidden sm:block">
-            <span className="text-gray-900 font-bold text-base leading-tight block">ALazzaz Trading</span>
+            <span className="text-gray-900 font-bold text-base leading-tight block">HX Trading</span>
             <span className="text-red-700 font-semibold text-xs block tracking-wide">&amp; Contracting Co.</span>
           </div>
         </Link>

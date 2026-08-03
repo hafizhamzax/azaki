@@ -8,7 +8,7 @@ export default function OnlinePurchase() {
       <Navbar />
       <main className="flex-1">
         {/* Hero */}
-        <section className="bg-gradient-to-br from-blue-900 via-blue-800 to-blue-700 text-white py-20">
+        <section className="bg-gradient-to-br from-gray-900 via-red-900 to-gray-900 text-white py-20">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <ScrollAnimation>
               <h1 className="text-4xl md:text-6xl font-bold">Request a Quote</h1>
